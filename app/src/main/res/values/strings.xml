@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Coffee Counter</string>
+    <string name="coffee_count_text">Tazas de café: %1$d</string>
+    <string name="too_much_caffeine_warning">¡Demasiada cafeína!</string>
+    <string name="add_cup_button">Añadir taza</string>
+    <string name="reset_button">Reiniciar</string>
+    <string name="coffee_image_description">Imagen ilustrativa de una taza de café</string>
+</resources>
